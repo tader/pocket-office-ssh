@@ -23,3 +23,7 @@ Run module tests with `cd android && ./gradlew :ssh:testDebugUnitTest`.
 
 
 Local configuration, credentials, device data, screenshots and build outputs are excluded. This is a source snapshot of work in progress.
+
+## CI and release delivery
+
+GitHub Actions checks every branch and pull request. Release Please manages versioned releases and artifact delivery. See [CI/CD, dependency pins, signing, and server images](https://github.com/tader/pocket-office-launcher/blob/main/docs/ci-cd.md).
